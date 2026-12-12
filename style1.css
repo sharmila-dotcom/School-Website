@@ -1,0 +1,146 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background-color: #EFDECD;
+    padding: 20px 50px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  header .logo img {
+    height: 150px;
+    margin-right: 10px;
+  }
+
+  header h1 {
+    font-size:3rem;
+    color: #333;
+    margin: 0;
+  }
+
+  nav {
+    margin-top: 15px;
+  }
+
+  nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1rem;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: #ff9900;
+  }
+  /* Text inside the slider */
+  .hero .text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px 40px;
+    border-radius: 10px;
+  }
+
+  .hero h1 {
+    font-size:2rem;
+    margin: 0;
+    color: #ffcc00;
+  }
+
+  .hero span {
+    color: #ff9900;
+  }
+
+  .program-details {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: #333;
+  }
+
+  footer {
+    background-color: #EFDECD; /* Almond brown footer color */
+    color: #000; /* Black text color */
+    padding: 30px 20px;
+    font-family: 'Arial', sans-serif;
+  }
+
+  footer .footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+  }
+
+  footer h3 {
+    font-size: 1.4em;
+    color: #000; /* Black for headings */
+  }
+
+  footer ul {
+    list-style-type: none;
+    padding: 0;
+  }
+
+  footer li {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    color: #000; /* Black text for links */
+  }
+
+  footer a {
+    text-decoration: none;
+    color: #000; /* Black text color for links */
+    font-size: 1.2em;
+  }
+
+  footer a:hover {
+    color: #9E7B5D; /* Beaver brown on hover */
+    transform: scale(1.1);
+    transition: color 0.3s, transform 0.3s;
+  }
+
+  footer .footer-map a {
+    text-decoration: none;
+    color: #000;
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+  }
+
+  footer .footer-map img {
+    width: 150px;
+    margin-bottom: 10px;
+    transition: transform 0.3s;
+  }
+
+  footer .footer-map img:hover {
+    transform: scale(1.1);
+  }
+
+  footer .footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 1rem;
+    color: #000;
+  }
+
+  footer .footer-bottom a {
+    text-decoration: none;
+    color: #9F8170;
+  }
+
+  footer .footer-bottom a:hover {
+    text-decoration: underline;}
